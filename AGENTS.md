@@ -1,25 +1,28 @@
-# Medical Hunger Penalty by Expand
+# Medical Hunger and Thirst Penalties by Expand
 
-Adjust the hunger cost of using medical items with one MCM slider. The player keeps
-the specified percentage of the item's current LTX penalty. Default is 50%.
-100% passes through GAMMA's behavior. 0% cancels the penalty.
+The FOMOD installs exactly one DLTX patch. All presets use the same destination
+file and change only negative eat_satiety and positive eat_thirstiness values
+for the same 27 medicine and drug sections. The LTX numbers are fixed.
+The percentages are reductions, so the retained fractions are 0.75, 0.50 and 0.25.
 
-The public item-use callback offsets the queued negative satiety change before the
-engine clamps it. The fixed filter is `kind = i_medical` and `eat_satiety < 0`.
-Skip custom timed engine medicine influences (`apply_time_sec >= 0`). Do not use
-the satiety property to read or restore hunger. Inventory previews use raw config values.
+Baselines are Anomaly item files plus GAMMA Medications Balance and Actor
+Damage Balancer. Checked against base GAMMA, dev2, and v34 - fatal error mod
+setup with its drinks and radiation rebalancing add-on. The items reassigned to
+the medical inventory tab from the drink file are outside the patch scope.
+Verify effective values if another addon changes the same keys, because DLTX
+sets literals. The legacy MCM source is preserved outside the package.
 
-## In-game verification plan
+The workspace-only src/gamedata junction points at the 50% option for the existing
+MO2 live link. Package builds use the numbered option folders.
 
-- In profiles `G.A.M.M.A` and `v34 - fatal error mod setup`, use an Akvatab with
-  room on the hunger bar for the full penalty. Compare the next condition update
-  at 100%, 50% and 0%. With configured satiety -0.125, expect losses of 0.125,
-  0.0625 and 0 respectively, plus normal elapsed-time hunger. If another setting
-  or mod changes the item's value, calculate expected results from the effective LTX.
-- Repeat near empty satiety, after a save reload, and with food and a medical
-  item whose satiety is zero or positive. This should show correct clamping,
-  one correction per dose, and passthrough for items outside the filter.
-- Check Apply, Reset, Default, and Discard and reopen MCM in English and Russian.
-  With MCM absent or no saved value, expect 50% still. Compare thirst from the
-  same item at both slider endpoints. Record a case as unverified if the dose
-  was canceled or an unrelated hunger change obscured the result.
+## In-game checks
+
+- Install each preset via MO2 and check that exactly one patch exists under
+  gamedata/configs. Check the engine log for DLTX errors after loading a save.
+- From the same save at moderate hunger and thirst, use an Akvatab at each
+  preset. Its baseline values are -0.125 satiety and +0.2 thirstiness.
+  Expect -0.09375 and +0.15, -0.0625 and +0.1, or -0.03125 and +0.05.
+- Repeat with the radiation protector, a medicine without a hunger penalty,
+  and an ordinary drink. Verify the effective config and compare actual changes
+  with expected values after allowing for natural hunger and thirst.
+  Record when another source obscures an observed meter change.

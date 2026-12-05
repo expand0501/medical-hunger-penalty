@@ -7,3 +7,6 @@ meta.ini
 # Built zips are attached to GitHub Releases, not committed
 *.zip
 *.7z
+
+# Workspace junction for the 50% MO2 live link
+/src/gamedata/

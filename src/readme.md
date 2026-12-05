@@ -1,22 +1,33 @@
-# Medical Hunger Penalty by Expand 0.1.0
+# Medical Hunger and Thirst Penalties by Expand 0.2.0
 
 ## English
 
-Install through Mod Organizer 2 and enable the mod. In MCM, open **Medical Hunger
-Penalty**. The slider keeps 0–100% of each medical item's hunger penalty. The
-default is 50%, including when MCM is absent. Changes apply to the next use.
+Install through Mod Organizer 2 and choose one reduction for both hunger and thirst penalties from GAMMA medical items.
 
-The slider affects the hunger cost of items classified as medical. Item tooltips
-and stat previews can still show the original item values. The addon can be
-installed or removed mid-playthrough.
+| Reduction | Penalty remaining |
+|---|---:|
+| 25% | 75% |
+| 50% | 50% |
+| 75% | 25% |
+
+The installer selects the item values through DLTX. Reinstall in MO2 to change presets and restart the game. If upgrading from the old hunger-only MCM version, replace its installation and disable any second copy, including a live-linked copy.
+
+Covers 27 GAMMA medicines and drugs. The preset affects only negative satiety and positive thirst values on those items. It is safe to add or remove mid-playthrough. A later DLTX patch for the same item keys can override these values.
 
 ## Русский
 
-Установите мод через Mod Organizer 2 и включите его. В MCM откройте раздел
-**Голод от медикаментов**. Ползунок задаёт долю исходного штрафа к сытости от 0 до
-100%. По умолчанию используется 50%, в том числе без MCM. Настройка действует со
-следующего применения медикамента.
+Установите мод через Mod Organizer 2 и выберите один вариант снижения штрафов к сытости и жажде от медикаментов GAMMA.
 
-Ползунок влияет на штраф к сытости у предметов категории «Медицина». Подсказки
-инвентаря могут показывать исходные значения. Мод можно установить или удалить
-в процессе прохождения.
+| Снижение | Остаток штрафа |
+|---|---:|
+| 25% | 75% |
+| 50% | 50% |
+| 75% | 25% |
+
+Установщик выбирает значения предметов через DLTX. Чтобы сменить вариант, переустановите мод в MO2 и перезапустите игру. При обновлении старой версии с MCM замените её и отключите вторую копию мода, если она есть.
+
+Вариант влияет только на штрафы к сытости и жажде от 27 медикаментов и препаратов GAMMA. Мод можно установить или удалить в процессе прохождения. DLTX-патч, загружаемый позже, может переопределить значения для тех же предметов.
+
+## Version history / История версий
+
+- 0.2.0 — FOMOD with three presets for both penalties. / FOMOD с тремя вариантами снижения обоих штрафов.

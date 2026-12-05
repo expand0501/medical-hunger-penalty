@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Medical Hunger and Thirst Penalties 0.2.0</moduleName>
+  <requiredInstallFiles>
+    <file source="readme.md" destination="readme.md" priority="0" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="Medical penalties / Штрафы от медикаментов">
+      <optionalFileGroups order="Explicit">
+        <group name="Choose one reduction / Выберите степень снижения" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="25% reduction / Снижение на 25%">
+              <description>Reduces medical hunger and thirst penalties by 25%. You keep 75% of both penalties.
+
+Снижает штрафы к сытости и жажде от медикаментов на 25%. Остаётся 75% от исходных штрафов.</description>
+              <files>
+                <folder source="01 Reduction 25\gamedata" destination="gamedata" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="50% reduction / Снижение на 50%">
+              <description>Reduces medical hunger and thirst penalties by 50%. You keep 50% of both penalties.
+
+Снижает штрафы к сытости и жажде от медикаментов на 50%. Остаётся 50% от исходных штрафов.</description>
+              <files>
+                <folder source="02 Reduction 50\gamedata" destination="gamedata" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="75% reduction / Снижение на 75%">
+              <description>Reduces medical hunger and thirst penalties by 75%. You keep 25% of both penalties.
+
+Снижает штрафы к сытости и жажде от медикаментов на 75%. Остаётся 25% от исходных штрафов.</description>
+              <files>
+                <folder source="03 Reduction 75\gamedata" destination="gamedata" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

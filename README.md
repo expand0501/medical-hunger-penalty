@@ -1,7 +1,7 @@
-# Medical Hunger Penalty by Expand
+# Medical Hunger and Thirst Penalties by Expand
 
-G.A.M.M.A. addon with a live MCM slider for hunger penalties from medical items.
-See the [English and Russian instructions](src/readme.md).
+G.A.M.M.A. addon with 25%, 50%, and 75% reduction presets for both hunger and thirst penalties from medical items.
 
-Дополнение для G.A.M.M.A. с настройкой штрафа к сытости от медикаментов.
-[Инструкция на русском и английском](src/readme.md).
+Дополнение для G.A.M.M.A. с вариантами снижения штрафов к сытости и жажде от медикаментов на 25%, 50% и 75%.
+
+[Installation and compatibility / Установка и совместимость](src/readme.md)

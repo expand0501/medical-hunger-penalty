@@ -1,9 +1,16 @@
 {
-  "name": "Medical Hunger Penalty",
-  "version": "0.1.0",
-  "zip": "Medical_Hunger_Penalty_by_Expand_{version}",
+  "name": "Medical Hunger and Thirst Penalties",
+  "version": "0.2.0",
+  "zip": "Medical_Hunger_and_Thirst_Penalties_by_Expand_{version}",
+  "zipLegacy": [
+    "Medical_Hunger_Penalty_by_Expand_{version}"
+  ],
   "versionFiles": [
     "src/readme.md",
-    "src/gamedata/scripts/medical_hunger_penalty.script"
+    "src/fomod/info.xml",
+    "src/fomod/ModuleConfig.xml",
+    "src/01 Reduction 25/gamedata/configs/mod_system_zzzz_medical_hunger_thirst_penalties.ltx",
+    "src/02 Reduction 50/gamedata/configs/mod_system_zzzz_medical_hunger_thirst_penalties.ltx",
+    "src/03 Reduction 75/gamedata/configs/mod_system_zzzz_medical_hunger_thirst_penalties.ltx"
   ]
 }
