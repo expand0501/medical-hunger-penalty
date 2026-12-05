@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ui_mcm_menu_medical_hunger_penalty"><text>Голод от медикаментов</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_author"><text>Автор: Expand</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_penalty"><text>Голод от медикаментов (%)</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_penalty_desc"><text>Доля исходного штрафа к сытости при использовании медикаментов. 0% убирает штраф, 50% уменьшает его вдвое, 100% сохраняет исходное значение. Настройка действует со следующего применения медикамента.</text></string>
+</string_table>

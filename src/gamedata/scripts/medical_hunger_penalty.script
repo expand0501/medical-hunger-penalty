@@ -1,0 +1,53 @@
+-- Medical Hunger Penalty by Expand 0.1.0
+
+local defaults = { penalty = 50 }
+local refund_fraction = (100 - defaults.penalty) / 100
+local min, max = math.min, math.max
+local tonumber = tonumber
+
+function get_default_penalty()
+	return defaults.penalty
+end
+
+local function apply_options()
+	local value = ui_mcm and tonumber(ui_mcm.get("medical_hunger_penalty/penalty"))
+	if not value or value ~= value then
+		value = defaults.penalty
+	end
+	refund_fraction = (100 - min(100, max(0, value))) / 100
+end
+
+local function actor_on_item_use(item, section)
+	if refund_fraction == 0 or not item or not section then
+		return
+	end
+
+	local ini = system_ini()
+	if not ini or ini:r_string_ex(section, "kind") ~= "i_medical" then
+		return
+	end
+
+	local satiety = ini:r_float_ex(section, "eat_satiety")
+	if not satiety or satiety >= 0 then
+		return
+	end
+
+	local apply_time = ini:r_float_ex(section, "apply_time_sec")
+	if apply_time and apply_time >= 0 then
+		return
+	end
+
+	local actor = db and db.actor
+	if not actor or not actor:alive() then
+		return
+	end
+
+	-- The engine has queued the item's loss. Offset it before the satiety update clamps it.
+	actor:change_satiety(-satiety * refund_fraction)
+end
+
+function on_game_start()
+	apply_options()
+	RegisterScriptCallback("on_option_change", apply_options)
+	RegisterScriptCallback("actor_on_item_use", actor_on_item_use)
+end

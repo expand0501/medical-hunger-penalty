@@ -1,0 +1,13 @@
+function on_mcm_load()
+	return {
+		id = "medical_hunger_penalty",
+		sh = true,
+		gr = {
+			{ id = "author", type = "desc", text = "ui_mcm_medical_hunger_penalty_author" },
+			{
+				id = "penalty", type = "track", val = 2, min = 0, max = 100, step = 5,
+				prec = 0, def = medical_hunger_penalty.get_default_penalty()
+			}
+		}
+	}
+end

@@ -1,0 +1,9 @@
+{
+  "name": "Medical Hunger Penalty",
+  "version": "0.1.0",
+  "zip": "Medical_Hunger_Penalty_by_Expand_{version}",
+  "versionFiles": [
+    "src/readme.md",
+    "src/gamedata/scripts/medical_hunger_penalty.script"
+  ]
+}

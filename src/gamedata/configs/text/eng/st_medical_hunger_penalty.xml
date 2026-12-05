@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ui_mcm_menu_medical_hunger_penalty"><text>Medical Hunger Penalty</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_author"><text>by Expand</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_penalty"><text>Medical item hunger penalty (%)</text></string>
+	<string id="ui_mcm_medical_hunger_penalty_penalty_desc"><text>How much hunger you keep from using medical items. 0% removes the penalty, 50% halves it, and 100% uses the full penalty. Applies to the next dose after Apply.</text></string>
+</string_table>
