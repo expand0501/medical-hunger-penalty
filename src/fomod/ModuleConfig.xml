@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Medical Hunger and Thirst Penalties 0.2.0</moduleName>
+  <moduleName>Medical Hunger and Thirst Penalties 1.0.0</moduleName>
   <requiredInstallFiles>
     <file source="readme.md" destination="readme.md" priority="0" />
   </requiredInstallFiles>

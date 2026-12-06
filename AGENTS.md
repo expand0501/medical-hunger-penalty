@@ -15,6 +15,8 @@ sets literals. The legacy MCM source is preserved outside the package.
 The workspace-only src/gamedata junction points at the 50% option for the existing
 MO2 live link. Package builds use the numbered option folders.
 
+Expand confirmed in-game testing of 0.2.0 before the 1.0.0 release.
+
 ## In-game checks
 
 - Install each preset via MO2 and check that exactly one patch exists under
